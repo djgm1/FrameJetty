@@ -4,7 +4,7 @@ Send photos straight from your camera to your Mac. FrameJetty lives in the menu 
 
 **[Download FrameJetty for Mac](https://github.com/djgm1/FrameJetty/releases/latest/download/FrameJetty.zip)** · [All releases](https://github.com/djgm1/FrameJetty/releases) · [☕ Buy me a coffee](https://buymeacoffee.com/danieljgmas)
 
-For Intel and Apple silicon Macs running macOS 13 Ventura or later. No GitHub account needed.
+For Intel and Apple silicon Macs running macOS 13 Ventura or later.
 
 ## Try it on your next shoot
 
