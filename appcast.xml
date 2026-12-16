@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>FrameJetty</title>
+    <item>
+      <title>FrameJetty v1.1.1</title>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/djgm1/FrameJetty/releases/tag/v1.1.1</link>
+      <enclosure url="https://github.com/djgm1/FrameJetty/releases/download/v1.1.1/FrameJetty.zip" length="3263324" type="application/octet-stream" sparkle:edSignature="QmAFCNTpscgkzaSYuKYl2Au+Fllch8eg40+0dYaK+2HBcPbYZDDWE9Om00cm11QPe6GuB62Eb1H3V/2d4jYbCw=="></enclosure>
+    </item>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: 1T0aHv2zKjTprWqIAv2+u3XkXiHO7ugJp8mH1WoURhJHAo16VALoxzF9ff4sGu5kSBXVpx9HM8PSSKpainenCg==
+length: 1033
+-->
