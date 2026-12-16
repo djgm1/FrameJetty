@@ -1,4 +1,4 @@
-# FrameJetty
+# FrameJetty - From Camera to MacOS Photo Transfer
 
 Send photos straight from your camera to your Mac. FrameJetty lives in the menu bar, shows the latest shots as they arrive and saves them in a folder you choose. You can also send them to Apple Photos.
 
